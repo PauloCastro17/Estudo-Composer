@@ -1,0 +1,24 @@
+{
+    "name": "paulocastro/buscardor-cursos",
+    "description": "Buscador de Cursos",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Paulocastro\\BuscadorDeCursos\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Paulo Castro",
+            "email": "castropaulo172004@gmail.com"
+        }
+    ],
+    "require": {
+        "guzzlehttp/guzzle": "^7.10",
+        "symfony/dom-crawler": "^8.0",
+        "symfony/css-selector": "^8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13"
+    }
+}
